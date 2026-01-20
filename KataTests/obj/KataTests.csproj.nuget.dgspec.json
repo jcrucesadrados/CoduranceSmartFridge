@@ -1,0 +1,120 @@
+{
+  "format": 1,
+  "restore": {
+    "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/KataTests/KataTests.csproj": {}
+  },
+  "projects": {
+    "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/Kata.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/Kata.csproj",
+        "projectName": "Kata",
+        "projectPath": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/Kata.csproj",
+        "packagesPath": "/Users/jcrucesadrados/.nuget/packages/",
+        "outputPath": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/jcrucesadrados/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://inditex.jfrog.io/artifactory/api/nuget/v3/nuget-public/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.107/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    },
+    "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/KataTests/KataTests.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/KataTests/KataTests.csproj",
+        "projectName": "KataTests",
+        "projectPath": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/KataTests/KataTests.csproj",
+        "packagesPath": "/Users/jcrucesadrados/.nuget/packages/",
+        "outputPath": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/KataTests/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/Users/jcrucesadrados/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net8.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {},
+          "https://inditex.jfrog.io/artifactory/api/nuget/v3/nuget-public/index.json": {}
+        },
+        "frameworks": {
+          "net8.0": {
+            "targetAlias": "net8.0",
+            "projectReferences": {
+              "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/Kata.csproj": {
+                "projectPath": "/Users/jcrucesadrados/Codurance/Katas/CoduranceSmartFridge/Kata/Kata.csproj"
+              }
+            }
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net8.0": {
+          "targetAlias": "net8.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/local/share/dotnet/sdk/8.0.107/PortableRuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
